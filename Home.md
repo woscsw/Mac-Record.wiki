@@ -8,6 +8,8 @@ mac开发环境记录
 	穷孩子的密码管理工具，当时用不起1Password另外找的
 ##### 3.Mounty [地址](https://mounty.app/)
 	用于以读写模式在macOS下重新挂载受写保护的NTFS卷
+##### 4.spectacle [地址](https://www.spectacleapp.com/)
+        快捷键调整窗口,(Magnet Mac更好用，但是收费)
 ### idea配置
 ##### 1.设置Tab多行显示
  > Preferences: Editor > General > Editor Tabs 
