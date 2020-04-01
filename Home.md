@@ -12,8 +12,10 @@ mac开发环境记录
         快捷键调整窗口,(Magnet Mac更好用，但是收费)
 ### 开发环境
 ##### MySQL [地址](https://dev.mysql.com/downloads/)
-        MySQL Community Server
-
+        选MySQL Community Server
+        安装后执行vim ~/.bash_profile
+        添加PATH=${PATH}:/usr/local/mysql/bin
+        最后在命令行输入source ~/.bash_profile
 
 ### idea配置
 ##### 1.设置Tab多行显示
