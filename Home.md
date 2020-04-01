@@ -10,6 +10,11 @@ mac开发环境记录
 	用于以读写模式在macOS下重新挂载受写保护的NTFS卷
 ##### 4.spectacle [地址](https://www.spectacleapp.com/)
         快捷键调整窗口,(Magnet Mac更好用，但是收费)
+### 开发环境
+##### MySQL [地址](https://dev.mysql.com/downloads/)
+        MySQL Community Server
+
+
 ### idea配置
 ##### 1.设置Tab多行显示
  > Preferences: Editor > General > Editor Tabs 
